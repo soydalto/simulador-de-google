@@ -1,22 +1,22 @@
-document.querySelector('.form__microphone-icon').addEventListener("click",voiceSearchModalOpen);
-document.querySelector(".voice-search__close-modal").addEventListener("click",voiceSearchModalClose);
+document.querySelector('.form__microphone-icon').addEventListener("click",voiceSearchNowModalOpen);
+document.querySelector(".voice-search__close-modal").addEventListener("click",voiceSearchNowModalClose);
 document.querySelector(".voice-search__microphone-border").addEventListener("click",voiceRecognition)
 
 
-const voiceSearch = document.querySelector(".voice-search");
+const voiceSearchNow = document.querySelector(".voice-search");
 let microAceptado = false;
 
-const voiceSearchModalOpen = ()=>{
-	voiceSearch.style.display = "flex";
-	voiceSearch.style.animation = "aparecer 0.5s forwards";
+const voiceSearchNowModalOpen = ()=>{
+	voiceSearchNow.style.display = "flex";
+	voiceSearchNow.style.animation = "aparecer 0.5s forwards";
 	voiceRecognition();
 }
 
 
-const voiceSearchModalClose = () =>{
-	voiceSearch.style.animation = "desaparecer 0.25s forwards";
+const voiceSearchNowModalClose = () =>{
+	voiceSearchNow.style.animation = "desaparecer 0.25s forwards";
 	setTimeout(()=>{
-	    voiceSearch.style.display = "none";
+	    voiceSearchNow.style.display = "none";
 	},250)
 }
 
